@@ -8,11 +8,11 @@ body {
 
 .navbar,
 footer {
-  background-color: #198754; /* Bootstrap-এর স্ট্যান্ডার্ড সবুজ */
+  background-color: #198754;
 }
 
 .hero-section {
-  background-color: #146c43; /* গাঢ় সবুজ (গ্রেডিয়েন্ট ছাড়া সিম্পল) */
+  background-color: #146c43; 
   color: #ffffff;
   padding: 4rem 0;
 }
