@@ -1,0 +1,29 @@
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar,
+footer {
+  background-color: #198754; /* Bootstrap-এর স্ট্যান্ডার্ড সবুজ */
+}
+
+.hero-section {
+  background-color: #146c43; /* গাঢ় সবুজ (গ্রেডিয়েন্ট ছাড়া সিম্পল) */
+  color: #ffffff;
+  padding: 4rem 0;
+}
+
+.crop-img {
+  height: 170px;
+  object-fit: cover;
+  background-color: #e9ecef;
+}
+
+footer {
+  margin-top: auto;
+}
+
